@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pgpool
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pgpool
+  template:
+    metadata:
+      labels:
+        app: pgpool
+    spec:
+      containers:
+        - name: pgpool
+          image: bitnami/pgpool:latest
+          ports:
+            - containerPort: 5432
+          env:
+            - name: PGPOOL_ADMIN_USERNAME
+              value: "admin"
+            - name: PGPOOL_ADMIN_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: pgpool-secrets
+                  key: admin-password
+            - name: PGPOOL_SR_CHECK_USER
+              value: "postgres"
+            - name: PGPOOL_SR_CHECK_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: pgpool-secrets
+                  key: postgres-password
+            - name: PGPOOL_HEALTH_CHECK_USER
+              value: "postgres"
+            - name: PGPOOL_HEALTH_CHECK_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: pgpool-secrets
+                  key: postgres-password
+            - name: PGPOOL_POSTGRES_USERNAME
+              value: "postgres"
+            - name: PGPOOL_POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: pgpool-secrets
+                  key: postgres-password
+            - name: PGPOOL_BACKEND_NODES
+              value: "0:10.110.0.3:5432,1:10.110.0.19:5432,2:10.110.0.21:5432"
+          volumeMounts:
+            - name: config
+              mountPath: /bitnami/pgpool/conf
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "500Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1024Mi"
+      volumes:
+        - name: config
+          configMap:
+            name: pgpool-config

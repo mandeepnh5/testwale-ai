@@ -1,0 +1,56 @@
+global:
+  resolve_timeout: 1m  # updated from 5m to 1m
+
+inhibit_rules:
+  - equal:
+    - namespace
+    - alertname
+    source_matchers:
+    - severity = critical
+    target_matchers:
+    - severity =~ warning|info
+  - equal:
+    - namespace
+    - alertname
+    source_matchers:
+    - severity = warning
+    target_matchers:
+    - severity = info
+  - equal:
+    - namespace
+    source_matchers:
+    - alertname = InfoInhibitor
+    target_matchers:
+    - severity = info
+  - target_matchers:
+    - alertname = InfoInhibitor
+
+receivers:
+  - name: "null"
+  - name: "gmail-notifications"
+    email_configs:
+      - to: <alert-email>
+        from: <alert-email>
+        smarthost: smtp.gmail.com:587
+        auth_username: <alert-email>
+        auth_identity: <alert-email>
+        auth_password: 
+        send_resolved: true
+        headers:
+          subject: " Prometheus -  Alert  "
+        text: "{{ range .Alerts }} Hi, \n{{ .Annotations.summary }}  \n {{ .Annotations.description }} {{end}} "
+
+route:
+  group_by:
+    - namespace
+  group_wait: 10s  # updated from 30s
+  group_interval: 2m  # updated from 5m
+  repeat_interval: 2m  # updated from 12h
+  receiver: 'gmail-notifications'  # updated from "null"
+  routes:
+    - matchers:
+        - alertname = "Watchdog"
+      receiver: "null"
+
+templates:
+  - /etc/alertmanager/config/*.tmpl

@@ -1,0 +1,5 @@
+*.env
+*__pycache__*
+testing-db-461109-07ee778a4228.json
+cloud-sql-proxy.x64.exe
+gemini_cache.json

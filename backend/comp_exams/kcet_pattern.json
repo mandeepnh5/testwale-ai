@@ -1,0 +1,1651 @@
+[
+  {
+    "exam_name": "kcet",
+    "total_questions": 240,
+    "subjects": {
+        "Mathematics": 60,
+        "Physics": 60,
+        "Chemistry": 60,
+        "Biology": 60
+    },
+    "marks_per_question": 1,
+    "negative_marking": {
+        "enabled": false,
+        "marks_deducted": 0
+    },
+    "duration_minutes": "320",
+    "languages": ["English", "Kannada"],
+    "question_types": ["MCQ"],
+    
+    "distribution": {
+      "Physics": {
+        "Kinetic Theory Of Gases": {
+          "easy": 3,
+          "medium": 1,
+          "hard": 0
+        },
+        "Fluid Mechanics": {
+          "easy": 3,
+          "medium": 1,
+          "hard": 1
+        },
+        "Work, Energy And Power": {
+          "easy": 3,
+          "medium": 2,
+          "hard": 0
+        },
+        "Units And Dimensions": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Kinematics": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 0
+        },
+        "Projectile Motion": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Newton'S Laws Of Motion": {
+          "easy": 3,
+          "medium": 1,
+          "hard": 0
+        },
+        "Heat And Thermodynamics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics - Gauss'S Law": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics - Electric Field And Motion Of Charged Particles": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Electrostatics - Electric Dipole": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics - Electric Potential": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Electrostatics - Electric Potential Energy": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Lenses": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Optics - Prism": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Interference": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Diffraction": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Ray Optics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Units And Measurement": {
+          "easy": 3,
+          "medium": 0,
+          "hard": 0
+        },
+        "Circular Motion": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Center Of Mass": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Properties Of Matter": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Waves And Sound": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics": {
+          "easy": 6,
+          "medium": 9,
+          "hard": 2
+        },
+        "Electricity - Current Electricity": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Magnetism": {
+          "easy": 4,
+          "medium": 5,
+          "hard": 1
+        },
+        "Electromagnetism - Ac Circuits": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Semiconductors": {
+          "easy": 3,
+          "medium": 2,
+          "hard": 0
+        },
+        "Communication Systems": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Motion In One Dimension": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Heat Transfer": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Gravitation": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Friction": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Fluid Mechanics - Viscosity": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Fluid Mechanics - Viscosity And Poiseuille'S Law": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Thermodynamics - Carnot Engine": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Rotational Motion": {
+          "easy": 3,
+          "medium": 3,
+          "hard": 0
+        },
+        "Properties Of Matter - Stress And Strain": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Electrostatics - Electric Field": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics - Electric Potential And Energy": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Electrostatics - Coulomb'S Law And Dielectrics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics - Capacitors": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Current Electricity - Ohm'S Law": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Current Electricity - Resistors": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Current Electricity": {
+          "easy": 3,
+          "medium": 7,
+          "hard": 0
+        },
+        "Current Electricity - Cells": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Magnetism - Biot-Savart Law": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Magnetism - Motion Of Charged Particles In Magnetic Field": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Modern Physics - Cyclotron": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Magnetism - Magnetic Properties Of Materials": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Magnetism - Earth'S Magnetism": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Magnetism - Electromagnetic Induction": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Alternating Current - Ac Circuits": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Electromagnetic Induction - Faraday'S Law": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Alternating Current - Lcr Circuits": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Alternating Current": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Alternating Current - Transformers": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Modern Physics - Photoelectric Effect": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Optics - Mirrors": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Wave Optics - Diffraction": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Wave Optics - Interference": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Modern Physics - Matter Waves": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Modern Physics - Atomic Structure": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 0
+        },
+        "Modern Physics - Nuclear Physics": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Waves": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 0
+        },
+        "Modern Physics": {
+          "easy": 5,
+          "medium": 6,
+          "hard": 0
+        },
+        "Collisions And Momentum": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Nuclear Physics": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Wave Optics": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Geometrical Optics": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Thermodynamics": {
+          "easy": 2,
+          "medium": 3,
+          "hard": 0
+        },
+        "Simple Harmonic Motion": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Mechanical Properties Of Solids": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Optics - Polarization": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Resolving Power": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Optics - Young'S Double Slit Experiment": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Modern Physics - De-Broglie Wavelength": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Modern Physics - Rutherford'S Experiment": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electromagnetism": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ac Circuits": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Oscillations": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Electromagnetic Waves": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Mechanics - Properties Of Solids": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electrostatics/Gravitation": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Laws Of Motion": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Elasticity": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 1
+        },
+        "Capacitance": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Solid State Physics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Modern Physics - Radioactivity": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Vectors": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        }
+      },
+      "Chemistry": {
+        "Coordination Compounds": {
+          "easy": 3,
+          "medium": 3,
+          "hard": 1
+        },
+        "Solid State": {
+          "easy": 5,
+          "medium": 4,
+          "hard": 0
+        },
+        "Organic Chemistry - Aldehydes And Ketones": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Biomolecules - Amino Acids": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Acid-Base": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Periodic Table": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - General Organic Chemistry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Chemical Kinetics": {
+          "easy": 3,
+          "medium": 5,
+          "hard": 0
+        },
+        "Solutions": {
+          "easy": 8,
+          "medium": 2,
+          "hard": 0
+        },
+        "Electrochemistry": {
+          "easy": 5,
+          "medium": 4,
+          "hard": 0
+        },
+        "Chemical Bonding": {
+          "easy": 4,
+          "medium": 5,
+          "hard": 0
+        },
+        "D- And F- Block Elements": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Photosynthesis": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Plant Reproduction": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Biomolecules": {
+          "easy": 7,
+          "medium": 3,
+          "hard": 0
+        },
+        "Metabolism": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Genetics": {
+          "easy": 5,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ecology": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Human Reproduction": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Stoichiometry": {
+          "easy": 1,
+          "medium": 2,
+          "hard": 0
+        },
+        "Periodic Properties": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Surface Chemistry": {
+          "easy": 6,
+          "medium": 2,
+          "hard": 0
+        },
+        "Metallurgy": {
+          "easy": 3,
+          "medium": 0,
+          "hard": 0
+        },
+        "P-Block Elements": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Inorganic Chemistry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Noble Gases": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Lanthanides": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Aromatic Compounds": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Aldehydes, Ketones And Carboxylic Acids": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 0
+        },
+        "Organic Chemistry - Phenols": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Alcohols": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Carboxylic Acids": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Amines": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 0
+        },
+        "Organic Chemistry - Reduction Reactions": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Carbohydrates": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Vitamins": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Polymers": {
+          "easy": 4,
+          "medium": 0,
+          "hard": 0
+        },
+        "Chemistry In Everyday Life": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Atomic Structure": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 0
+        },
+        "Periodic Properties - Atomic Radius": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Isomerism": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Chemical Bonding - Hybridization": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "States Of Matter - Gaseous State": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Chemical Equilibrium": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Acid-Base Concepts": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Redox Reactions": {
+          "easy": 3,
+          "medium": 1,
+          "hard": 0
+        },
+        "S-Block Elements": {
+          "easy": 3,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Silicon Compounds": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - P-Block Elements": {
+          "easy": 1,
+          "medium": 4,
+          "hard": 0
+        },
+        "Inorganic Chemistry - D-Block Elements": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Haloalkanes And Haloarenes": {
+          "easy": 1,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Hydrocarbons": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Coordination Chemistry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Nuclear Chemistry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Gaseous State": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Acids And Bases": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Thermodynamics": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Drugs": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Polymers": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "States Of Matter": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ionic Equilibrium": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 1
+        },
+        "Inorganic Chemistry - Qualitative Analysis": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Reagents": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Biomolecules - Vitamins": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Periodic Properties": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Acids And Bases": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physical Chemistry - Gaseous State": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Conversions": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Reduction": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Named Reactions": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Qualitative Analysis": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Carbon And Its Compounds": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "D And F Block Elements": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Chemical Thermodynamics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Haloalkanes": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Inorganic Chemistry - F-Block Elements": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Inorganic Chemistry - Coordination Compounds": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Alcohols, Phenols And Ethers": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 1
+        },
+        "Organic Chemistry - Biomolecules": {
+          "easy": 7,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Reactions": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Organic Chemistry - Ethers And Phenols": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Reactions Of Diazonium Salts": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Biomolecules - Carbohydrates": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Electronic Configuration": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Aldehydes": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organometallic Compounds": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Evolution": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Diseases": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Botany": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "General Chemistry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Environmental Chemistry": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Periodic Table": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Acid-Base Chemistry": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Pigments": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Organic Chemistry - Metabolic Pathways": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Organic Chemistry - Plant Hormones": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Biochemistry": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        }
+      },
+      "Mathematics": {
+        "Calculus - Indefinite Integration": {
+          "easy": 0,
+          "medium": 4,
+          "hard": 0
+        },
+        "Inequalities": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Calculus - Applications Of Derivatives": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Probability": {
+          "easy": 6,
+          "medium": 8,
+          "hard": 0
+        },
+        "Calculus - Differentiation": {
+          "easy": 2,
+          "medium": 3,
+          "hard": 0
+        },
+        "Calculus - Application Of Derivatives": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Calculus - Integration": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Functions": {
+          "easy": 3,
+          "medium": 1,
+          "hard": 0
+        },
+        "Set Theory": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 0
+        },
+        "Binary Operations": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Trigonometry": {
+          "easy": 2,
+          "medium": 5,
+          "hard": 0
+        },
+        "Trigonometry - Inverse Trigonometric Functions": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Coordinate Geometry": {
+          "easy": 2,
+          "medium": 2,
+          "hard": 0
+        },
+        "Calculus - Definite Integration": {
+          "easy": 1,
+          "medium": 5,
+          "hard": 0
+        },
+        "Statistics": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Vectors": {
+          "easy": 2,
+          "medium": 7,
+          "hard": 0
+        },
+        "Sequences And Series": {
+          "easy": 1,
+          "medium": 2,
+          "hard": 0
+        },
+        "Combinatorics": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Binomial Theorem": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Calculus - Mean Value Theorem": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Calculus - Limits": {
+          "easy": 0,
+          "medium": 5,
+          "hard": 0
+        },
+        "Calculus - Application Of Integration": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Not Clear From Given Text": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Coordinate Geometry - Circles": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Algebra - Inequalities": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Permutations And Combinations": {
+          "easy": 0,
+          "medium": 4,
+          "hard": 0
+        },
+        "Mathematical Induction/Number Theory": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Coordinate Geometry - Straight Lines": {
+          "easy": 4,
+          "medium": 0,
+          "hard": 0
+        },
+        "Complex Numbers": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Coordinate Geometry - Hyperbola": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Calculus - Functions": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Mathematical Logic": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Set Theory And Relations": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Differential Equations": {
+          "easy": 1,
+          "medium": 3,
+          "hard": 0
+        },
+        "Approximations": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Calculus - Rolle'S Theorem": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Calculus - Increasing And Decreasing Functions": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Probability - Conditional Probability": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Functions - Domain And Range": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Probability - Binomial Distribution": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Mathematical Induction": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "3D Geometry": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Calculus - Area Under Curve": {
+          "easy": 0,
+          "medium": 3,
+          "hard": 0
+        },
+        "Coordinate Geometry - Ellipse": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Calculus - Differential Equations": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Calculus - Continuity And Differentiability": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Mensuration": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Coordinate Geometry - Parabola": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Arithmetic Progression": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Mathematical Reasoning": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Coordinate Geometry - 3D Geometry": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 0
+        },
+        "Linear Programming": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 1
+        },
+        "Matrices": {
+          "easy": 1,
+          "medium": 2,
+          "hard": 0
+        },
+        "Determinants": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Inverse Trigonometric Functions": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Sets": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Circles": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        }
+      },
+      "Biology": {
+        "Cell Biology - Transport": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Plant Physiology - Mineral Nutrition": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Plant Physiology - Photosynthesis": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Cell Biology - Respiration": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Plant Biology": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Human Reproduction And Development": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Genetics": {
+          "easy": 6,
+          "medium": 8,
+          "hard": 0
+        },
+        "Molecular Biology": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 0
+        },
+        "Cell Biology - Prokaryotes": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Animal Physiology - Circulation": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Biology In Human Welfare": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Human Health And Disease": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Principles Of Inheritance And Variation": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 1
+        },
+        "Molecular Basis Of Inheritance": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 0
+        },
+        "Environmental Issues": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Molecular Biology - Dna Replication": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Ecology - Species Interactions": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Animal Physiology - Excretion": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Botany - Reproduction In Flowering Plants": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Genetics - Hardy-Weinberg Principle": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Taxonomy": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Cell Biology": {
+          "easy": 3,
+          "medium": 0,
+          "hard": 0
+        },
+        "Plant Kingdom - Algae": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Morphology Of Flowering Plants": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Anatomy Of Flowering Plants": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Animal Tissues": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology - Circulation": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology - Digestion": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Physiology - Respiration": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology/Immunity": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology - Hormones": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Reproduction": {
+          "easy": 7,
+          "medium": 2,
+          "hard": 0
+        },
+        "Reproduction - Sexual Reproduction In Plants": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Reproductive System": {
+          "easy": 5,
+          "medium": 1,
+          "hard": 0
+        },
+        "Reproductive Health": {
+          "easy": 3,
+          "medium": 0,
+          "hard": 0
+        },
+        "Embryology": {
+          "easy": 0,
+          "medium": 2,
+          "hard": 0
+        },
+        "Evolution": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Plant Kingdom": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ecology - Community Interactions": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ecology - Ecological Succession": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ecology - Decomposition": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Biodiversity And Conservation": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Biological Classification - Kingdom Fungi": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Animal Classification": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Plant Morphology": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Plant Anatomy": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Enzymes": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Photosynthesis": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Respiration": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Digestion And Absorption": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Excretion": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Chemical Coordination And Integration": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Reproduction In Organisms": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Plant Reproduction": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 0
+        },
+        "Molecular Biology - Transcription": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Molecular Biology - Translation": {
+          "easy": 1,
+          "medium": 1,
+          "hard": 0
+        },
+        "Molecular Biology - Gene Regulation": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Genetics - Population Genetics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Genetics - Human Genome Project": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Ecology - Desertification": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Ecology": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Ecology - Biodiversity Conservation": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Evolution - Human Evolution": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Reproductive Biology": {
+          "easy": 2,
+          "medium": 1,
+          "hard": 0
+        },
+        "Digestive System": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology/Immunology": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Sensory Organs": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Endocrinology": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Reproduction And Development": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Immunology": {
+          "easy": 2,
+          "medium": 0,
+          "hard": 0
+        },
+        "Genetics - Incomplete Dominance": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Genetics - Genetic Disorders": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Genetics - Dihybrid Cross": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Molecular Biology - Griffith'S Experiment": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Genetics - Bacterial Genetics": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        },
+        "Human Physiology - Respiratory System": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Physiology - Homeostasis": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Ecology - Adaptations": {
+          "easy": 1,
+          "medium": 0,
+          "hard": 0
+        },
+        "Ecology- Adaptation": {
+          "easy": 0,
+          "medium": 1,
+          "hard": 0
+        }
+      }
+    }
+  }
+]

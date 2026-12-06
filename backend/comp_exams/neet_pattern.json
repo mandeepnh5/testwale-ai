@@ -1,0 +1,332 @@
+{
+    "exam_name": "NEET",
+    "total_questions": 180,
+    "subjects": {
+      "Physics": 45,
+      "Chemistry": 45,
+      "Biology": 90
+    },
+    "marks_per_question": 4,
+    "negative marking": {
+      "enabled": true,
+      "marks_deducted": "1"
+    },
+    "duration_minutes": 180,
+    "languages": ["English", "Hindi", "Assamese", "Bengali", "Gujarati", "Kannada", "Malayalam", "Marathi", "Odia", "Punjabi", "Tamil", "Telugu", "Urdu"],
+    "question_types": ["MCQ"], 
+
+  "distribution": {
+    "Physics": {
+      "Mechanics": {
+        "aliases": ["Mechanics", "Laws of Motion", "Newton's Laws of Motion", "Laws of Motion"],
+        "count": 7
+      },
+      "Work, Energy and Power": {
+        "aliases": ["Work, Energy and Power", "Work, Power & Energy"],
+        "count": 2
+      },
+      "Circular Motion": {
+        "aliases": ["Circular Motion", "Kinematics - Circular Motion", "Mechanics - Circular Motion"],
+        "count": 2
+      },
+      "Units and Measurements": {
+        "aliases": ["Units and Dimensions", "Units and Measurement", "Units and Measurements"],
+        "count": 1
+      },
+      "Kinematics": {
+        "aliases": ["Kinematics", "Mechanics - Kinematics", "Kinematics/Momentum"],
+        "count": 3
+      },
+      "Current Electricity": {
+        "aliases": ["Current Electricity", "Electricity - Current", "Electricity and Circuits"],
+        "count": 3
+      },
+      "Magnetism and Matter": {
+        "aliases": ["Magnetism", "Magnetism - Magnetic Force", "Moving Charges and Magnetism"],
+        "count": 2
+      },
+      "Electromagnetic Induction": {
+        "aliases": ["Electromagnetic Induction"],
+        "count": 1
+      },
+      "Alternating Current": {
+        "aliases": ["Alternating Current"],
+        "count": 2
+      },
+      "Electromagnetic Waves": {
+        "aliases": ["Electromagnetic Waves", "Electromagnetic Induction"],
+        "count": 1
+      },
+      "Optics": {
+        "aliases": ["Optics", "Ray Optics", "Wave Optics", "Optics - Wave Optics", "Optics - Interference", "Optics - Refraction", "Wave Optics - Interference"],
+        "count": 3
+      },
+      "Modern Physics": {
+        "aliases": [
+          "Modern Physics - Atomic Structure", "Atomic Structure", 
+          "Modern Physics - Radioactivity", "Radioactivity",
+          "Modern Physics - Nuclear Physics", "Nuclear Physics",
+          "Modern Physics - Photoelectric Effect", "Photoelectric Effect",
+          "Modern Physics - Dual Nature", "Dual Nature of Matter and Radiation"
+        ],
+        "count": 2
+      },
+      "Gravitation": {
+        "aliases": ["Gravitation", "Centre of Mass & System of Particles", "Center of Mass and Collision -", "Center of Mass"],
+        "count": 2
+      },
+      "Mechanics of Solids and Fluids": {
+        "aliases": ["Mechanical Properties of Solids", "Elasticity", "Mechanical Properties of Fluids", "Fluid Mechanics", "Surface Tension"],
+        "count": 4
+      },
+      "Oscillations": {
+        "aliases": ["Oscillations", "Oscillations - Simple Harmonic Motion", "Waves and Oscillations"],
+        "count": 1
+      },
+      "Waves": {
+        "aliases": ["Waves", "Waves - Sound Waves", "Waves - Doppler Effect"],
+        "count": 2
+      },
+      "Thermodynamics": {
+        "aliases": ["Thermodynamics", "Heat and Thermodynamics", "Thermodynamics - Kinetic Theory", "Heat Transfer"],
+        "count": 2
+      },
+      "Kinetic Theory of Gases": {
+        "aliases": ["Kinetic Theory of Gases"],
+        "count": 1
+      },
+      "Electrostatics": {
+        "aliases": ["Electrostatics", "Electric Charges and Fields", "Electrostatic Potential and Capacitance", "Electrostatics - Capacitance"],
+        "count": 3
+      },
+      "Thermal Properties of Matter": {
+        "aliases": ["Thermal Properties of Matter", "Thermal Properties of Matter - Black Body Radiation"],
+        "count": 1
+      }
+    },
+
+
+    "Chemistry": {
+      "Chemical Bonding & Periodic Table": {
+        "aliases": [
+          "Chemical Bonding",
+          "Chemical Bonding and Molecular Structure",
+          "Chemical Bonding - Acid-Base",
+          "Chemical Bonding - Isoelectronic and Isostructural Species",
+          "Chemical Bonding - Lewis Acids and Bases",
+          "Chemical Bonding - Molecular Orbital Theory",
+          "Periodic Table",
+          "Periodic Table and Periodicity",
+          "Periodic Properties"
+        ],
+        "count": 5
+      },
+
+      "p-Block & s-Block Elements": {
+        "aliases": [
+          "p-Block Elements",
+          "p-Block Elements - Boron Family",
+          "s-Block Elements",
+          "s-Block Elements - Alkaline Earth Metals",
+          "s-Block Elements - Beryllium",
+          "d and f Block Elements",
+          "d and f block elements",
+          "d- and f- Block Elements",
+          "f-Block Elements",
+          "d and f block elements",
+          "d‑ and f‑Block Elements"
+        ],
+        "count": 4
+      },
+
+      "Coordination Compounds & Inorganic Chemistry": {
+        "aliases": [
+          "Coordination Compounds",
+          "Inorganic Chemistry - Coordination Compounds"
+        ],
+        "count": 2
+      },
+
+      "Metallurgy & Qualitative Analysis": {
+        "aliases": [
+          "Metallurgy",
+          "Inorganic Chemistry - Metallurgy",
+          "Qualitative Analysis",
+          "Physical Chemistry - Ionic Equilibrium",
+          "Inorganic Chemistry - Hydrates"
+        ],
+        "count": 2
+      },
+
+      "Hydrogen & General Inorganic": {
+        "aliases": [
+          "Hydrogen",
+          "Hydrogen and its Compounds",
+          "Some Basic Concepts of Chemistry",
+          "Basic Concepts of Chemistry",
+          "Mole Concept",
+          "Some Basic Concepts of Chemistry - Mole Concept"
+        ],
+        "count": 3
+      },
+
+      "Gaseous State & States of Matter": {
+        "aliases": [
+          "Gaseous State",
+          "States of Matter"
+        ],
+        "count": 2
+      },
+
+      "Solutions & Surface Chemistry": {
+        "aliases": [
+          "Solutions",
+          "Surface Chemistry",
+          "Physical Chemistry - Solid State"
+        ],
+        "count": 2
+      },
+
+      "Chemical Equilibrium & Thermodynamics": {
+        "aliases": [
+          "Chemical Equilibrium",
+          "Equilibrium",
+          "Chemical Thermodynamics",
+          "Thermodynamics"
+        ],
+        "count": 3
+      },
+
+      "Chemical Kinetics": {
+        "aliases": ["Chemical Kinetics"],
+        "count": 2
+      },
+
+      "Electrochemistry": {
+        "aliases": ["Electrochemistry", "Physical Chemistry - Electrochemistry"],
+        "count": 2
+      },
+
+      "Solid State": {
+        "aliases": ["Solid State", "Physical Chemistry - Solid State"],
+        "count": 1
+      },
+
+      "Atomic Structure & Nuclear Chemistry": {
+        "aliases": [
+          "Atomic Structure",
+          "Nuclear Chemistry",
+          "Inorganic Chemistry - Electronic Configuration"
+        ],
+        "count": 1
+      },
+
+      "Hydrocarbons & Aromatic Compounds": {
+        "aliases": [
+          "Hydrocarbons",
+          "Aromatic Compounds",
+          "Organic Chemistry - Hydrocarbons",
+          "Organic Chemistry - Aromatic Compounds"
+        ],
+        "count": 3
+      },
+
+      "Alcohols, Phenols & Ethers": {
+        "aliases": [
+          "Alcohols",
+          "Organic Chemistry - Alcohols",
+          "Organic Chemistry - Alcohols and Ethers",
+          "Organic Chemistry - Phenols",
+          "Organic Chemistry - Ethers",
+          "Organic Chemistry - Alcohols, Phenols and Ethers"
+        ],
+        "count": 3
+      },
+
+      "Aldehydes, Ketones & Carboxylic Acids": {
+        "aliases": [
+          "Aldehydes",
+          "Aldehydes and Ketones",
+          "Aldehydes, Ketones and Carboxylic Acids",
+          "Organic Chemistry - Aldehydes, Ketones and Carboxylic Acids"
+        ],
+        "count": 3
+      },
+
+      "Alkyl Halides & Haloarenes": {
+        "aliases": [
+          "Alkyl Halide",
+          "Haloalkanes",
+          "Haloalkanes and Haloarenes",
+          "Organic Chemistry - Halides",
+          "Organic Chemistry - Haloalkanes",
+          "Organic Chemistry - Haloalkanes and Haloarenes"
+        ],
+        "count": 2
+      },
+
+      "Organic Nitrogen Compounds": {
+        "aliases": ["Amines", "Organic Chemistry - Amines"],
+        "count": 2
+      },
+
+      "Biomolecules": {
+        "aliases": ["Biomolecules", "Organic Chemistry - Biomolecules", "Biomolecules - Carbohydrates", "Biomolecules - Enzymes", "Biomolecules - Vitamins", "Carbohydrates"],
+        "count": 1
+      },
+
+      "Polymers": {
+        "aliases": ["Polymers", "Organic Chemistry - Polymers"],
+        "count": 1
+      },
+
+      "Chemical in Everyday Life & Environmental Chemistry": {
+        "aliases": ["Chemistry in Everyday Life", "Environmental Chemistry", "Environmental Chemistry - Pollution Control"],
+        "count": 1
+      }
+    },
+
+
+    "Biology": {
+      "Genetics and Evolution": {
+        "aliases": ["Genetics", "Genetics - Mendelian Inheritance", "Principles of Inheritance and Variation", "Molecular Basis of Inheritance", "Evolution", "Evolution - Human Evolution"],
+        "count": 17
+      },
+
+      "Human Physiology": {
+        "aliases": ["Human Physiology", "Human Physiology - Blood", "Human Physiology - Circulation", "Body Fluids and Circulation", "Human Physiology - Digestion", "Digestion and Absorption", "Human Physiology - Excretion", "Excretory Products and their Elimination", "Human Physiology - Respiration", "Breathing and Exchange of Gases", "Human Physiology - Nervous System", "Human Physiology - Endocrine System", "Hormones", "Chemical Coordination and Integration", "Immune System", "Immunity", "Human Physiology - Immunity"],
+        "count": 12
+      },
+
+      "Animal Kingdom & Diversity": {
+        "aliases": ["Animal Kingdom", "Animal Diversity", "Animal Diversity - Invertebrates", "Animal Kingdom - Invertebrates", "Animal Kingdom - Vertebrates", "Animal Kingdom - Chordates", "Animal Kingdom - Echinodermata", "Animal Kingdom - Amphibia", "Animal Kingdom - Fishes", "Animal Kingdom - Frog", "Animal Kingdom - Cockroach", "Animal Kingdom - Dentition", "Animal Kingdom - Parasites", "Animal Classification", "Animal Morphology"],
+        "count": 12
+      },
+
+      "Cell Biology & Biomolecules": {
+        "aliases": ["Cell Biology", "Cell - The Unit of Life", "Cell: The Unit of Life", "Cell Biology - Cell Division", "Cell Biology - Cell Cycle", "Cell Cycle", "Cell Cycle and Cell Division", "Molecular Biology", "Molecular Biology - DNA", "Molecular Basis of Inheritance", "Biomolecules", "Biomolecules - Carbohydrates and Proteins", "Biomolecules - Enzymes", "Biochemistry", "Biochemistry - Amino Acids", "Biochemistry - Proteins", "Biochemistry - Macromolecules", "Enzymes"],
+        "count": 9
+      },
+
+      "Plant Physiology & Reproduction": {
+        "aliases": ["Plant Physiology", "Plant Physiology - Photosynthesis", "Photosynthesis in Higher Plants", "Plant Physiology - Respiration", "Respiration in Plants", "Plant Physiology - Growth", "Plant Reproduction", "Reproduction in Flowering Plants", "Sexual Reproduction in Flowering Plants"],
+        "count": 13
+      },
+
+      "Ecology & Environment": {
+        "aliases": ["Ecology", "Ecology - Biodiversity", "Biodiversity and Conservation", "Ecology - Ecosystem", "Ecology - Energy Flow", "Ecology - Nutrient Cycles", "Ecology - Pollution", "Ecology - Interactions", "Environmental Issues", "Environmental Biology - Pollution", "Biodiversity", "Ecosystem", "Ecology and Environment", "Environmental Issues"],
+        "count": 9
+      },
+
+      "Biotechnology & Microbiology": {
+        "aliases": ["Biotechnology", "Biotechnology - Principles and Processes", "Biotechnology - Applications", "Biotechnology and its Applications", "Biotechnology - Genetic Engineering", "Biotechnology - Recombinant DNA Technology", "Microbiology", "Microbiology - Applications of Microbes"],
+        "count": 11
+      },
+
+      "Structural Organisation & Animal Tissues": {
+        "aliases": ["Animal Tissues", "Animal Tissues - Epithelial Tissue", "Structural Organisation in Animals", "Structural Organisation in Animals - Muscle Tissue", "Botany - Plant Anatomy", "Plant Anatomy", "Plant Anatomy - Root", "Plant Anatomy - Stem", "Plant Anatomy - Tissues"],
+        "count": 7
+      }
+    }
+  }
+}

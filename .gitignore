@@ -1,0 +1,9 @@
+/secrets
+/.vscode
+# Local secrets (real values stay on this machine; commit the .example files instead)
+backend/firebase-adminsdk.json
+frontend/.env.local
+k8s/backend/backend-secrets.yaml
+k8s/pgpool/pgpool-secrets.yaml
+k8s/pgpool/pgpool-config.yaml
+k8s/grafana/alert-smtp.yaml

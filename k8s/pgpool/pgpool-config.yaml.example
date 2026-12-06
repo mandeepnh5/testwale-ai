@@ -1,0 +1,64 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pgpool-config
+data:
+  pgpool.conf: |
+    listen_addresses = '*'
+    port = 5432
+    socket_dir = '/var/run/postgresql'
+    pcp_listen_addresses = '*'
+    pcp_port = 9898
+
+    backend_hostname0 = '10.110.0.3'      # Primary
+    backend_port0 = 5432
+    backend_weight0 = 1
+    backend_flag0 = 'ALWAYS_MASTER'
+
+    backend_hostname1 = '10.110.0.19'     # Replica 1
+    backend_port1 = 5432
+    backend_weight1 = 1
+    backend_flag1 = 'DISALLOW_TO_FAILOVER'
+
+    backend_hostname2 = '10.110.0.21'     # Replica 2
+    backend_port2 = 5432
+    backend_weight2 = 1
+    backend_flag2 = 'DISALLOW_TO_FAILOVER'
+
+    enable_pool_hba = on
+    pool_passwd = 'pool_passwd'
+    num_init_children = 100
+    max_pool = 50
+    child_life_time = 300
+    child_max_connections = 0
+    connection_cache = on
+
+    load_balance_mode = on
+    master_slave_mode = on
+    sr_check_period = 10
+    sr_check_user = 'postgres'
+    sr_check_password = '<db-password>'
+    health_check_period = 10
+    health_check_user = 'postgres'
+    health_check_password = '<db-password>'
+    failover_command = ''
+    failback_command = ''
+    log_destination = 'stderr'
+    log_connections = on
+    log_disconnections = on
+    log_statement = on
+    log_per_node_statement = on
+    synchronous_standby_names = '*'
+    synchronous_commit = remote_apply
+    wal_log_hints = on
+    log_statement = on
+    log_per_node_statement = on
+    log_connections = on
+    log_disconnections = on
+    log_client_messages = on
+
+  pool_hba.conf: |
+    host    all         all         0.0.0.0/0       trust
+
+  pool_passwd: |
+    postgres:<db-password>

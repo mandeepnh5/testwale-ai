@@ -1,0 +1,43 @@
+{
+  "Physics": {
+    "Kinematics": 2,
+    "Rotational": 1,
+    "Photoelectric Effect": 1,
+    "Optics": 2,
+    "Errors":1,
+    "Gravitation":2,
+    "Magnetism":3,
+    "Electrostatics":2,
+    "Fluid":1,
+    "Electricity":2,
+    "Thermodynamics":1
+  },
+  "Chemistry": {
+    "Electrochemistry":2,
+    "Solutions":1,
+    "Kinetics":1,
+    "Thermodynamics":1,
+    "Solid":1,
+    "Reaction Mechanism":1,
+    "Aldehydes":1,
+    "Organic Chemistry - Reactions":2,
+    "Stoichiometry":2,
+    "p-block":2,
+    "Inorganic Chemistry - Reactions":2,
+    "Bonding":1,
+    "Coordination":1
+  },
+  "Mathematics":{
+    "Vectors":2,
+    "Differential":2,
+    "Probability":2,
+    "Definite Integration":2,
+    "Trigonometry":1,
+    "Limits":1,
+    "Derivatives":2,
+    "Quadratic Equations":1,
+    "Differentiation":1,
+    "Matrices":2,
+    "Coordinate Geometry":2
+  }
+}

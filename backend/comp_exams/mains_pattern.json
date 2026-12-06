@@ -1,0 +1,251 @@
+{
+  "exam_name": "JEE Main",
+  "total_questions": 75,
+  "subjects": {
+    "Physics": 25,
+    "Chemistry": 25,
+    "Mathematics": 25
+  },
+  "marks_per_question": 4,
+  "negative marking": {
+    "enabled": true,
+    "marks_deducted": "1"
+  },
+  "duration_minutes": 180,
+  "languages": ["English", "Hindi"],
+  "question_types": ["MCQ"],
+  "distribution": {
+    "Physics": {
+      "Mechanics": {
+        "aliases": ["Mechanics", "Laws of Motion", "Newton's Laws of Motion"],
+        "count": 4
+      },
+      "Work, Energy and Power": {
+        "aliases": ["Work, Energy and Power", "Work, Power & Energy"],
+        "count": 1
+      },
+      "Circular Motion": {
+        "aliases": ["Circular Motion", "Kinematics - Circular Motion"],
+        "count": 1
+      },
+      "Units and Measurements": {
+        "aliases": ["Units and Dimensions", "Units and Measurement"],
+        "count": 1
+      },
+      "Kinematics": {
+        "aliases": ["Kinematics", "Mechanics - Kinematics"],
+        "count": 2
+      },
+      "Current Electricity": {
+        "aliases": ["Current Electricity", "Electricity - Current"],
+        "count": 2
+      },
+      "Magnetism and Matter": {
+        "aliases": ["Magnetism", "Magnetism - Magnetic Force"],
+        "count": 1
+      },
+      "Electromagnetic Induction": {
+        "aliases": ["Electromagnetic Induction"],
+        "count": 1
+      },
+      "Alternating Current": {
+        "aliases": ["Alternating Current"],
+        "count": 1
+      },
+      "Electromagnetic Waves": {
+        "aliases": ["Electromagnetic Waves"],
+        "count": 1
+      },
+      "Optics": {
+        "aliases": ["Optics", "Ray Optics", "Wave Optics"],
+        "count": 2
+      },
+      "Modern Physics": {
+        "aliases": [
+          "Modern Physics - Atomic Structure",
+          "Modern Physics - Radioactivity",
+          "Modern Physics - Nuclear Physics",
+          "Modern Physics - Photoelectric Effect"
+        ],
+        "count": 1
+      },
+      "Gravitation": {
+        "aliases": ["Gravitation"],
+        "count": 1
+      },
+      "Mechanics of Solids and Fluids": {
+        "aliases": ["Mechanical Properties of Solids", "Mechanical Properties of Fluids"],
+        "count": 2
+      },
+      "Oscillations": {
+        "aliases": ["Oscillations"],
+        "count": 1
+      },
+      "Waves": {
+        "aliases": ["Waves"],
+        "count": 1
+      },
+      "Thermodynamics": {
+        "aliases": ["Thermodynamics"],
+        "count": 1
+      },
+      "Kinetic Theory of Gases": {
+        "aliases": ["Kinetic Theory of Gases"],
+        "count": 1
+      },
+      "Electrostatics": {
+        "aliases": ["Electrostatics"],
+        "count": 2
+      }
+    },
+    "Chemistry": {
+      "Chemical Bonding & Periodic Table": {
+        "aliases": [
+          "Chemical Bonding",
+          "Chemical Bonding and Molecular Structure",
+          "Periodic Table",
+          "Periodic Table and Periodicity"
+        ],
+        "count": 3
+      },
+      "p-Block & s-Block Elements": {
+        "aliases": [
+          "p-Block Elements",
+          "s-Block Elements",
+          "d and f Block Elements"
+        ],
+        "count": 3
+      },
+      "Coordination Compounds & Inorganic Chemistry": {
+        "aliases": ["Coordination Compounds"],
+        "count": 1
+      },
+      "Metallurgy & Qualitative Analysis": {
+        "aliases": ["Metallurgy", "Qualitative Analysis"],
+        "count": 1
+      },
+      "Hydrogen & General Inorganic": {
+        "aliases": ["Hydrogen", "Some Basic Concepts of Chemistry"],
+        "count": 2
+      },
+      "Gaseous State & States of Matter": {
+        "aliases": ["Gaseous State", "States of Matter"],
+        "count": 1
+      },
+      "Solutions & Surface Chemistry": {
+        "aliases": ["Solutions", "Surface Chemistry"],
+        "count": 1
+      },
+      "Chemical Equilibrium & Thermodynamics": {
+        "aliases": ["Chemical Equilibrium", "Thermodynamics"],
+        "count": 2
+      },
+      "Chemical Kinetics": {
+        "aliases": ["Chemical Kinetics"],
+        "count": 1
+      },
+      "Electrochemistry": {
+        "aliases": ["Electrochemistry"],
+        "count": 1
+      },
+      "Solid State": {
+        "aliases": ["Solid State"],
+        "count": 1
+      },
+      "Atomic Structure & Nuclear Chemistry": {
+        "aliases": ["Atomic Structure", "Nuclear Chemistry"],
+        "count": 1
+      },
+      "Hydrocarbons & Aromatic Compounds": {
+        "aliases": ["Hydrocarbons", "Aromatic Compounds"],
+        "count": 2
+      },
+      "Alcohols, Phenols & Ethers": {
+        "aliases": ["Alcohols", "Phenols", "Ethers"],
+        "count": 1
+      },
+      "Aldehydes, Ketones & Carboxylic Acids": {
+        "aliases": ["Aldehydes", "Ketones", "Carboxylic Acids"],
+        "count": 2
+      },
+      "Alkyl Halides & Haloarenes": {
+        "aliases": ["Alkyl Halides", "Haloarenes"],
+        "count": 1
+      },
+      "Organic Nitrogen Compounds": {
+        "aliases": ["Amines"],
+        "count": 1
+      },
+      "Biomolecules": {
+        "aliases": ["Biomolecules"],
+        "count": 1
+      },
+      "Polymers": {
+        "aliases": ["Polymers"],
+        "count": 1
+      },
+      "Chemical in Everyday Life & Environmental Chemistry": {
+        "aliases": ["Chemistry in Everyday Life", "Environmental Chemistry"],
+        "count": 1
+      }
+    },
+    "Mathematics": {
+      "Sets, Relations and Functions": {
+        "aliases": ["Sets", "Relations", "Functions"],
+        "count": 2
+      },
+      "Complex Numbers and Quadratic Equations": {
+        "aliases": ["Complex Numbers", "Quadratic Equations"],
+        "count": 2
+      },
+      "Matrices and Determinants": {
+        "aliases": ["Matrices", "Determinants"],
+        "count": 2
+      },
+      "Permutations and Combinations": {
+        "aliases": ["Permutations", "Combinations"],
+        "count": 1
+      },
+      "Binomial Theorem": {
+        "aliases": ["Binomial Theorem"],
+        "count": 1
+      },
+      "Sequences and Series": {
+        "aliases": ["Sequences", "Series"],
+        "count": 1
+      },
+      "Limit, Continuity and Differentiability": {
+        "aliases": ["Limit", "Continuity", "Differentiability"],
+        "count": 2
+      },
+      "Integral Calculus": {
+        "aliases": ["Integral Calculus"],
+        "count": 2
+      },
+      "Differential Equations": {
+        "aliases": ["Differential Equations"],
+        "count": 1
+      },
+      "Coordinate Geometry": {
+        "aliases": ["Coordinate Geometry"],
+        "count": 2
+      },
+      "Vector Algebra": {
+        "aliases": ["Vector Algebra"],
+        "count": 2
+      },
+      "Three Dimensional Geometry": {
+        "aliases": ["Three Dimensional Geometry"],
+        "count": 2
+      },
+      "Statistics and Probability": {
+        "aliases": ["Statistics", "Probability"],
+        "count": 2
+      },
+      "Trigonometry": {
+        "aliases": ["Trigonometry"],
+        "count": 3
+      }
+    }
+  }
+}

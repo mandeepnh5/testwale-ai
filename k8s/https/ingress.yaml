@@ -1,0 +1,30 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app-ingress
+  annotations:
+    kubernetes.io/ingress.global-static-ip-name: "gke-ingress-ip"
+    networking.gke.io/managed-certificates: "my-cert"  
+    kubernetes.io/ingress.class: "gce"
+    kubernetes.io/ingress.allow-http: "false"
+    ingress.gcp.kubernetes.io/proxy-body-size: "100m"
+spec:
+  ingressClassName: gce
+  rules:
+  - host: "testwale.ai"
+    http:
+      paths:
+      - path: /api/proxy
+        pathType: Prefix
+        backend:
+          service:
+            name: frontend
+            port:
+              number: 80
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: frontend
+            port:
+              number: 80
